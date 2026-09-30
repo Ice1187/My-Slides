@@ -2,6 +2,10 @@
 
 ## 2026 
 
+### SINCON
+
+- [Big Bang, Big Crunch: Expanding CTI & Distilling Reversing-Based Detection Rules Back Into It with AI](https://www.infosec-city.com/schedule/sin26-con)
+
 ### 臺大 資訊安全原理與實務 Principles and Practice of Cybersecurity
 - [從漏洞開始的一切：資安藍隊地圖與 AI 無法取代的人](260921%20資訊安全原理與實務-藍隊技術.pdf)
 
